@@ -12,6 +12,16 @@ The primary hackathon runtime is the MCP server at `/mcp`.
 - Health/proof endpoint: `/health`.
 - Existing classic Alexa Shopping Kit skill code remains in `src/index.js` as a secondary adapter, not as the Alexa+ eligibility claim.
 
+## Deployment authority and recovery
+
+The Node.js MCP server and classic Alexa Lambda package are distinct runtime targets. CI proves source and packaging, not a live MCP endpoint or a deployed Lambda. Cloudflare Workers is not an approved replacement runtime; do not invent a Wrangler entrypoint or configuration to satisfy an unrelated provider check.
+
+Provider reconciliation receipt (2026-12-04 UTC): the previously failing Cloudflare build lane was configured to exclude ordinary file changes, disable previews, and use version upload rather than automatic production promotion. Provider readback confirmed the existing active Worker version and repository connection were unchanged. The provider auto-build flag remained enabled, so exceptional builds may still occur. Existing previews stopped appearing in the list; recoverability was not verified.
+
+Before release, re-observe the current provider configuration and exact-head checks. Treat old Cloudflare failures as historical evidence, not a successful build or an application regression. Require runtime-specific proof for the MCP service and Lambda independently. Do not re-enable automatic Worker promotion without explicit approval and a reviewed compatible runtime.
+
+Rollback of the provider configuration requires separate approval: restore the recorded prior path exclusions (empty), deploy command (`npx wrangler deploy`), and preview enablement only after validating the resulting deployment risk. No resources, credentials, or routes should be deleted or altered as part of this rollback.
+
 ## Run locally
 
 ```bash
