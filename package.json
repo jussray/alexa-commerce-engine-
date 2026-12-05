@@ -14,7 +14,7 @@
     "verify": "npm run check && npm run verify:founder-intelligence && npm test"
   },
   "dependencies": {
-    "@modelcontextprotocol/node": "2.0.0",
+    "@modelcontextprotocol/node": "2.1.2",
     "@modelcontextprotocol/server": "2.4.0",
     "ask-sdk-core": "2.14.0",
     "zod": "4.6.7"

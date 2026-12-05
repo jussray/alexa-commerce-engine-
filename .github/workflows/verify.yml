@@ -1,8 +1,12 @@
 name: verify
 
 on:
+  # One automatic verification per PR update or main push; manual proof remains available before opening a PR.
   push:
+    branches: [main]
   pull_request:
+    branches: [main]
+  workflow_dispatch:
 
 permissions:
   contents: read
