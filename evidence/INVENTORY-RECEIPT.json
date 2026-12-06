@@ -1,0 +1,11 @@
+{
+  "application": "alexa-commerce-engine-",
+  "repository": "jussray/alexa-commerce-engine-",
+  "commitSHA": "f4dfaf07f8fc24645a8e6b54b8958a91130b11a5",
+  "criterion": "Ecosystem onboarding inventory: repository inventoried at an exact head with root structure and component presence read from the portfolio audit matrix; staged export set generated from the house skill sources.",
+  "observedAt": "2026-12-02T14:05:00Z",
+  "evidenceHash": "6a0ec627316baaa526541f61a49f08115d8c7720a2aa76a63a1a02bb7ddeb2c0",
+  "evidenceSource": "Export wave 3 prep fresh connector readbacks at the named head (portfolio audit never read this repo)",
+  "status": "INFERRED",
+  "authorizationGranted": false
+}
