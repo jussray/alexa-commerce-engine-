@@ -1,5 +1,12 @@
 # Alexa Commerce Engine / Shopping Compass
 
+## Current evidence snapshot — 2026-12-20
+
+**Current main:** `294a85606a5b0760985a0aa43a19c1d307287723`.
+
+The exact-main `verify` workflow passed. The repository's MCP server, judge simulator and classic Alexa adapter are separate runtime targets. **No current live MCP endpoint or deployed Lambda is established by this source/CI result.** The Amazon cart handoff prepares a bounded handoff; it does not claim a cart purchase or commission. Commission requires its own qualifying purchase and Associates earnings receipt.
+
+
 Shopping Compass is a multi-category Alexa+ commerce engine built around a self-hosted Model Context Protocol server. It helps a shopper describe what they need, ranks local catalog options against explicit constraints, shows what matched and what did not, and prepares a truthful Amazon handoff without pretending a cart action, purchase, or commission already happened.
 
 ## Alexa+ hackathon path
